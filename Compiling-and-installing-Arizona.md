@@ -41,7 +41,7 @@ Arizona can be installed onto a system instead of being just a portable executab
 
 **Configuring**
 
-Configuration file is pretty complex so I've made a [different Wiki page for it](https://github.com/tlpr/arizona/wiki/Bumper-directory-structure).
+Configuration file is pretty complex so I've made a [different Wiki page for it](https://github.com/tlpr/arizona/wiki/Creating-configuration-file).
 
 **Uninstallation**
 

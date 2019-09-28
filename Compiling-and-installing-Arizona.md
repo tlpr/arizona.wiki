@@ -4,11 +4,13 @@ BSD-based operating systems like FreeBSD/NetBSD are not yet tested.
 Microsoft Windows operating systems are not natively supported but you can use [WSL on Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 ### Arch Linux
+##### AUR package will appear soon.
+
 **Assumptions**
 * You're using fully configured Arch Linux with sudo and pacman set up.
 * You're running user with sudo permissions and not root.
 * Your system is up to date ( `sudo pacman -Syu` )
-* You're using Arch Linux and not Antergos, Manjaro or different Arch Linux-based distribution. (but it is very likely it will also work on them too)
+* You're using Arch Linux and not different Arch Linux-based distribution. (most likely it will also work on them too)
 
 **Requirements/Dependencies**
 * **core / make** (for compiling, can be deleted afterwards)
@@ -21,7 +23,7 @@ Microsoft Windows operating systems are not natively supported but you can use [
 
 One-liner to install those packages:
 
-` sudo pacman -S make pkgconf json-c clang mariadb-clients libshout `
+` sudo pacman -S make git pkgconf json-c clang mariadb-clients libshout `
 
 **Downloading**
 
@@ -45,4 +47,18 @@ Configuration file is pretty complex so I've made a [different Wiki page for it]
 
 **Uninstallation**
 
-You can remove Arizona from your system the same way as you installed her. Just change directory to arizona/src/ and execute `` sudo make uninstall `` command.
+If you wish you can remove Arizona from your system the same way as you installed her. Just change directory to arizona/src/ and execute `` sudo make uninstall `` command.
+
+**Cleaning up (optional)**
+
+If you've installed Arizona and want to delete packages used **only** for compiling and downloading you can execute this command:
+
+` sudo pacman -R git make pkgconf `
+
+Beware as those packages may be a dependency of yet different packages, if so pacman **should** block executing this command. Be cautious.
+
+If you've uninstalled Arizona and want to remove any dependency associated with it you can execute:
+
+` sudo pacman -R make git pkgconf json-c clang mariadb-clients libshout `
+
+Warning above also apply here.

@@ -4,7 +4,7 @@ BSD-based operating systems like FreeBSD/NetBSD are not yet tested.
 Microsoft Windows operating systems are not natively supported but you can use [WSL on Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 ### Arch Linux
-##### AUR package will appear soon.
+[AUR package](https://aur.archlinux.org/packages/arizona/)
 
 **Assumptions**
 * You're using fully configured Arch Linux with sudo and pacman set up.
